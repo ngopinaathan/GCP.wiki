@@ -1,5 +1,7 @@
 Welcome to the GCP wiki!
 
+gsutil ls  - 
+
 gsutil versioning set on gs://<bucket name> - to turn on bucket versioning
 
 gsutil versioning set off gs://<bucket name> - to turn off bucket versioning
