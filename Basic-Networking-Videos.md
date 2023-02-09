@@ -21,3 +21,9 @@ https://www.youtube.com/watch?v=kpuAr6hbRuk
 
 7. Basic of Windows Server
 https://www.elithecomputerguy.com/windows-server-2012/
+
+https://www.elithecomputerguy.com/2010/07/osi-model-demystified/
+
+https://www.elithecomputerguy.com/2010/11/tcp-ip-and-subnet-masking/
+
+https://www.elithecomputerguy.com/2011/02/networking-introduction/
